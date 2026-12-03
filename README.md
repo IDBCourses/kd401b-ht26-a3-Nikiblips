@@ -1,6 +1,6 @@
 # Lighthouse report
 
-Generated 2026-11-13 08:00 UTC from commit `89e1271`.
+Generated 2026-12-03 12:44 UTC from commit `bf7f3dc`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ For full explanations and advice, download **lighthouse-html-reports** from the 
 
 - **Browser errors were logged to the console**
 - **Touch targets do not have sufficient size or spacing.**
-- **Eliminate render-blocking resources** (Est savings of 0 ms)
+- **Eliminate render-blocking resources** (Est savings of 150 ms)
 - **Document does not have a meta description**
 - **Network dependency tree**
 - **Render blocking requests**
